@@ -1,1 +1,1 @@
-Welcome to the Pixocoin wiki!
+Welcome to the PixoCash wiki!
