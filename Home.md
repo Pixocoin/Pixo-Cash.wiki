@@ -1,7 +1,7 @@
 # Welcome to the PixoCash wiki!
 
 ### RPC Commands:
-Type **help** for an overview of available commands.
+Here are the PixoCash RPC commands.  Type **help** on the command-line for an overview of available commands.
 * addmultisigaddress <'["key","key"]'> [account]
 * backupwallet
 * createrawtransaction [{"txid":txid,"vout":n},...] {address:amount,...}
