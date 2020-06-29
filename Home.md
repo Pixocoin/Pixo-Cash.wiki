@@ -1,7 +1,7 @@
 Welcome to the PixoCash wiki!
 
 RPC Commands:
-
+,,,
 addmultisigaddress <'["key","key"]'> [account]
 backupwallet
 createrawtransaction [{"txid":txid,"vout":n},...] {address:amount,...}
@@ -57,3 +57,4 @@ verifymessage
 walletlock
 walletpassphrase
 walletpassphrasechange
+'''
