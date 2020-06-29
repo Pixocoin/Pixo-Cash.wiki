@@ -1,6 +1,6 @@
-Welcome to the PixoCash wiki!
+# Welcome to the PixoCash wiki!
 
-# RPC Commands:
+## RPC Commands:
 
 ### addmultisigaddress <'["key","key"]'> [account]
 ### backupwallet
